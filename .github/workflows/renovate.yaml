@@ -73,7 +73,7 @@ jobs:
       with:
         version: v0.38.4
     - name: Run Renovate
-      uses: renovatebot/github-action@9fea9f0fbf80401026d11d03911d62b1f70fef1f
+      uses: renovatebot/github-action@266fef21329c44765ad42f9dea1f01f5d2d91084
       with:
         token: ${{ steps.app-token.outputs.token }}
         configurationFile: .github/renovate-global.json
